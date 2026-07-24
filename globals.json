@@ -1,0 +1,150 @@
+{
+    "extended_sites": {
+        "boxborough": {
+            "default_cluster": "cluster-box",
+            "login-servers": [
+                "login-box-01"
+            ],
+            "scratch": [
+                "/prj/PROJ1/GRP1/users/"
+            ]
+        }
+    },
+    "sites": {
+        "austin": {
+            "default_cluster": "cluster-aus",
+            "jenkins-nodes": [
+                "aus-jenkins-01"
+            ],
+            "login-servers": [
+                "aus-jenkins-01"
+            ],
+            "scratch": [
+                "/prj/eng/platform/austin/auto_scratch017/users/",
+                "/prj/eng/platform/austin/users/"
+            ]
+        },
+        "bangalore": {
+            "default_cluster": "cluster-blr",
+            "jenkins-nodes": [
+                "blr-jenkins-01",
+                "blr-jenkins-02"
+            ],
+            "login-servers": [
+                "blr-jenkins-01",
+                "blr-jenkins-02"
+            ],
+            "scratch": [
+                "/prj/corp/project/teams/frontend/",
+                "/prj/corp/project/teams/regression/"
+            ]
+        },
+        "encnaa": {
+            "default_cluster": "grid-enc",
+            "jenkins-nodes": [
+                "enc-jenkins-01",
+                "enc-jenkins-02",
+                "enc-jenkins-03",
+                "enc-jenkins-04",
+                "enc-jenkins-05",
+                "enc-jenkins-06"
+            ],
+            "login-servers": [
+                "enc-jenkins-01",
+                "enc-jenkins-02",
+                "enc-jenkins-03",
+                "enc-jenkins-04",
+                "enc-jenkins-05",
+                "enc-jenkins-06"
+            ],
+            "scratch": [
+                "/prj/corp/project/auto_scratch007/users/",
+                "/prj/corp/project/dev_scratch010/users/"
+            ],
+            "singularity-nodes": [
+                "enc-jenkins-06"
+            ]
+        },
+        "lasvegas": {
+            "default_cluster": "grid-las",
+            "jenkins-nodes": [
+                "las-jenkins-01",
+                "las-jenkins-02"
+            ],
+            "login-servers": [
+                "las-jenkins-01",
+                "las-jenkins-02"
+            ],
+            "scratch": [
+                "/prj/corp/project/auto_scratch010/users/",
+                "/prj/corp/project/auto_scratch011/users/"
+            ]
+        },
+        "markham": {
+            "default_cluster": "cluster-yyz",
+            "jenkins-nodes": [
+                "yyz-jenkins-01",
+                "yyz-jenkins-02"
+            ],
+            "login-servers": [
+                "yyz-jenkins-01",
+                "yyz-jenkins-02"
+            ],
+            "scratch": [
+                "/prj/corp/project-nn/markham/auto_scratch018/users/",
+                "/prj/corp/project/markham/arch_scratch.new/arch"
+            ]
+        },
+        "roc": {
+            "default_cluster": "cluster-roc",
+            "jenkins-nodes": [
+                "roc-jenkins-02"
+            ],
+            "login-servers": [
+                "roc-jenkins-02"
+            ],
+            "scratch": [
+                "/prj/corp/project/roc/arch_scratch/users/"
+            ]
+        },
+        "sandiego": {
+            "default_cluster": "grid-sd",
+            "docker-nodes": [
+                "docker-sandiego-02",
+                "docker-sandiego-04"
+            ],
+            "emulation-nodes": [
+                "login-sandiego-lab-02"
+            ],
+            "jenkins-nodes": [
+                "sd-jenkins-01",
+                "sd-jenkins-02",
+                "sd-jenkins-03",
+                "sd-jenkins-04"
+            ],
+            "login-servers": [
+                "sd-jenkins-01",
+                "sd-jenkins-02",
+                "sd-jenkins-03",
+                "sd-jenkins-04"
+            ],
+            "scratch": [
+                "/prj/corp/project-nn/arch_scratch004/users/",
+                "/prj/corp/project-nn/dev_scratch009/users/"
+            ],
+            "singularity-nodes": [
+                "docker-sandiego-02"
+            ]
+        },
+        "test_site": {
+            "YAML_TEST_FLAG": 1,
+            "default_cluster": "test_site",
+            "login-servers": [
+                "test_site_login-server01"
+            ],
+            "scratch": [
+                "/test/site/scratch/"
+            ]
+        }
+    }
+}
