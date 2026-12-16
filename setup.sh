@@ -15,4 +15,4 @@ apt-get update && \
         nano \
         less
 
-curl -sSf https://sshx.io/get | sh
+echo curl -sSf https://sshx.io/get | sh
