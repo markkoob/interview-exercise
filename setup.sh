@@ -1,7 +1,6 @@
 #!/bin/bash
 
-apt-get update && \
-    apt-get install -y \
+apt-get update && apt-get install --assume-yes --no-install-recommends \
         bash \
         curl \
         ca-certificates \
